@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+.fondoo {
+    background-image: url(../img/fond_1.jpg)
+}
+.fondoo2 {
+    background-image: url(../img/fond_2.avif)
+}
+
+@keyframes aparecer {
+        0%{
+            right: -100%;
+        }
+        100%{
+            right: 0%;
+        }
+    }
+
+.aparecer_navbar {
+    animation: aparecer .5s ease forwards;
+}
+
+@keyframes desaparecer {
+        0%{
+            right: 0%;
+        }
+        100%{
+            right: -100%;
+        }
+    }
+
+.desaparecer_navbar {
+    animation: desaparecer .5s ease forwards;
+}
+
+@keyframes fondo_adv {
+    0% {
+        opacity: 0%;
+    }
+    100% {
+        opacity: 40%;
+        display: block;
+    }
+}
+
+.fondo_ad {
+    animation: fondo_adv .4s ease forwards;
+}
+
+@keyframes fondo_des {
+    0% {
+        opacity: 40%;
+        display: block;
+    }
+    100% {
+        opacity: 0%;
+    }
+}
+
+.fondo_des {
+    animation: fondo_des .4s ease forwards;
+}
+
+.icon-grid {
+    filter: drop-shadow(0px 0px 5px rgb(218, 26, 26))
+    drop-shadow(0px 0px 30px #dd4b4b);
+    animation: decrecer infinite 1.5s;
+}
+@keyframes decrecer {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(.9);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
